@@ -1,7 +1,7 @@
 # Welcome to the blog wiki!
 ## 基础技能
 ### OPS
-* [硬件相关](/docs/hardware/home)
+* [硬件相关](/docs/hardware/home.md)
 * [操作系统相关](/docs/operate_system/home)
 * [网络相关](/docs/network/home)
 * [应用层相关](/docs/application/home)
